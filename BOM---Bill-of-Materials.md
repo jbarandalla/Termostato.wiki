@@ -3,3 +3,5 @@
   - [16/20 MHz crystal](http://www.mouser.es/Passive-Components/Frequency-Control-Timing-Devices/Crystals/_/N-6zu9f?P=1z0wnukZ1z0wo8qZ1z0z7ymZ1z1414hZ1z0jmic&Ns=Pricing|0) and capacitors (two).
   - Push button (reset)
   - LED(s) and resistor(s)
+- RF 315/433 MHz Transmitter/Receiver modules
+- [AM2302](http://akizukidenshi.com/download/ds/aosong/AM2302.pdf) or DHT22, temperature and humidity module
