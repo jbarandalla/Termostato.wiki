@@ -37,3 +37,8 @@
      - [Embrio.io](http://www.embrio.io/)
   - [playground.arduino.cc/Main/DevelopmentTools](http://playground.arduino.cc/Main/DevelopmentTools)
  - [Fritzing](http://fritzing.org) para diseñar montajes, esquemas e incluso PCBs.
+
+# Electrónica
+
+ - [Arduino EMF Detector](https://www.youtube.com/watch?v=y1Bke3750WE), para entender el efecto de la radiación electromagnética en un cable suelto.
+ - [1-Day Project: Build Your Own Arduino Uno for $5](https://www.youtube.com/watch?v=sNIMCdVOHOM), el montaje de un Pro Mini con componentes discretos (uC, oscilador, dos condensadores y un LED).
