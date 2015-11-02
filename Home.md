@@ -46,4 +46,4 @@
 
  - [Arduino-USB: comunicación serie (RS232, USB, TTL)...](https://github.com/FreeJaus/ardupi/wiki/Arduino-USB:-comunicaci%C3%B3n-serie-%28RS232,-USB,-TTL%29-y-programaci%C3%B3n-%28sketch,-bootloader,-ISP...%29)
  - [Arduino EMF Detector](https://www.youtube.com/watch?v=y1Bke3750WE), para entender el efecto de la radiación electromagnética en un cable suelto.
- - [1-Day Project: Build Your Own Arduino Uno for $5](https://www.youtube.com/watch?v=sNIMCdVOHOM), el montaje de un Pro Mini con componentes discretos (uC, oscilador, dos condensadores y un LED).
+ - [1-Day Project: Build Your Own Arduino Uno for $5](https://www.youtube.com/watch?v=sNIMCdVOHOM), el montaje de un Pro Mini con componentes discretos (uC, oscilador, dos condensadores y un LED). Dependiendo del tamaño del proyecto, puede ser suficiente con un Attiny, como se ve en [How-To: Shrinkify Your Arduino Projects ](https://www.youtube.com/watch?v=30rPt802n1k).
