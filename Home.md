@@ -25,6 +25,8 @@
 
 # Arduino
 
+ - [ShiftOut](https://www.arduino.cc/en/Tutorial/ShiftOut), cómo utilizar un registro de desplazamiento para controlar (k*8 salidas, donde k:0,1,2...) utilizando sólo 3 puertos del Arduino.
+
  - IDEs alternativos parar trabajar con Arduino:
    - [CodeBlocks Arduino IDE](http://arduinodev.com/codeblocks/)
    - [MariaMole](http://dalpix.com/mariamole)
