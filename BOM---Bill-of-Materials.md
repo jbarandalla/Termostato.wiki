@@ -1,0 +1,5 @@
+- Arduino:
+  - [Atmega 328](http://www.mouser.es/Atmel/Semiconductors/Embedded-Processors-Controllers/Microcontrollers-MCU/8-bit-Microcontrollers-MCU/_/N-a85ik?P=1z0z7ptZ1yz9ylbZ1yzcksaZ1yzbnbeZ1yzbn7qZ1yrfw72Z1z0zlfhZ1z0w9s5Z1z0wa9bZ1z0wa6mZ1z0y146&Ns=Pricing|0)
+  - [16/20 MHz crystal](http://www.mouser.es/Passive-Components/Frequency-Control-Timing-Devices/Crystals/_/N-6zu9f?P=1z0wnukZ1z0wo8qZ1z0z7ymZ1z1414hZ1z0jmic&Ns=Pricing|0) and capacitors (two).
+  - Push button (reset)
+  - LED(s) and resistor(s)
